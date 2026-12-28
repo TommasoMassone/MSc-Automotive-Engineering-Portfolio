@@ -23,15 +23,15 @@ Here you will find detailed reports and presentations covering the following are
 
 ### 1. MSc Thesis - Machine Learning for Fault-Tolerant Energy-Efficient Torque-Vectoring Control of Electric Vehicles with Multiple Powertrains
 
-**Supervisor:** Prof. Aldo Sorniotti â€“ Politecnico di Torino, DIMEAS, Vehicle Dynamics Group
+**Supervisor:** Prof. Aldo Sorniotti - Politecnico di Torino, DIMEAS, Vehicle Dynamics Group
 
 **Tools used:** MATLAB/Simulink, ACADO Toolkit (NMPC code generation), IPG CarMaker 13.1.3 (co-simulation), neural network training and DAgger
 
 Case study: a small dual-motor electric vehicle (one motor per axle, 657 kg), modelled in CarMaker and controlled from Simulink through the motor torque targets and the friction brake torques, as a real control unit would.
 
 * **Energy-efficient NMPC:** extension of a Nonlinear Model Predictive Controller that coordinates axle torque vectoring, friction brakes and wheel slip control (7-DoF double-track prediction model, Magic Formula tyres, 25 ms sampling time). Four power-loss terms were added to the cost function: front and rear motor losses, longitudinal and lateral tyre slip losses.
-  * On a multiple step steer the NMPC reduces the maximum rear slip angle by 28 % and the yaw rate error by 36 % compared with the passive vehicle, and stays stable after a sudden friction drop where the passive vehicle spins out.
-  * With a free front/rear torque distribution, the motor loss terms bring the split close to the efficiency optimum and reduce the powertrain losses by about 4 %.
+  * On a multiple step steer the NMPC reduces the maximum rear slip angle by 28% and the yaw rate error by 36% compared with the passive vehicle, and stays stable after a sudden friction drop where the passive vehicle spins out.
+  * With a free front/rear torque distribution, the motor loss terms bring the split close to the efficiency optimum and reduce the powertrain losses by about 4%.
 * **Imitation learning with DAgger:** the NMPC (about 114 ms per call on average) was replaced by a neural network (31 inputs, two hidden layers of 64 neurons, 6 control actions) trained on the NMPC's decisions. DAgger (Dataset Aggregation) was used to correct the distribution shift between training and closed-loop driving.
   * The network runs about 9,700 times faster (0.012 ms per call) and reproduces the NMPC within a few percent on 22 manoeuvres outside the training data, including out-of-range parameters and a sine with dwell never seen in training.
 * **Fault tolerance:** loss of the front motor during the manoeuvre, analysed with reference to ISO 26262. Both controllers keep the vehicle stable, but only the NMPC reallocates the torque once the fault is detected: a network controller for a real vehicle needs fault scenarios in its training data.
@@ -77,7 +77,7 @@ Development of control strategies for a Series Hybrid Electric Vehicle (HEV) to 
 
 * Design of a V2N service for proactive EV charger discovery and reservation across urban and motorway scenarios.
 * The architecture follows a TCU â†’ MSP Cloud â†’ CPO pipeline with uplink telemetry every 10â€“30 s and downlink latency < 100 ms.
-* Three Technical Research Questions (TRQs) are defined and mapped to measurable KPIs: Age of Information (30â€“60 s), Coverage Probability (99 %) and Service Reliability (99 %, < 5 s).
+* Three Technical Research Questions (TRQs) are defined and mapped to measurable KPIs: Age of Information (30â€“60 s), Coverage Probability (99 %) and Service Reliability (99%, < 5 s).
 * Communication technology selection justifies 4G LTE as the current standard (99 % highway coverage, 30â€“50 ms latency), with 5G SA (Stand Alone) as the future-proof evolution.
 * Validation follows the FESTA framework with Naturalistic Field Trials and statistical KPI analysis.
 
