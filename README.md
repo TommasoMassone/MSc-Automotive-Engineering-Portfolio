@@ -21,7 +21,7 @@ Here you will find detailed reports and presentations covering the following are
 ---
 
 
-### 1. MSc Thesis â€“ Machine Learning for Fault-Tolerant Energy-Efficient Torque-Vectoring Control of Electric Vehicles with Multiple Powertrains
+### 1. MSc Thesis - Machine Learning for Fault-Tolerant Energy-Efficient Torque-Vectoring Control of Electric Vehicles with Multiple Powertrains
 
 **Supervisor:** Prof. Aldo Sorniotti â€“ Politecnico di Torino, DIMEAS, Vehicle Dynamics Group
 
