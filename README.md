@@ -76,7 +76,7 @@ Development of control strategies for a Series Hybrid Electric Vehicle (HEV) to 
 **Tools used:** FESTA Framework, FOT methodology, 4G LTE / 5G network analysis
 
 * Design of a V2N service for proactive EV charger discovery and reservation across urban and motorway scenarios.
-* Three Technical Research Questions (TRQs) are defined and mapped to measurable KPIs: Age of Information, Coverage Probability (99%) and Service Reliability (99%, < 5 s).
+* Three Technical Research Questions (TRQs) are defined and mapped to measurable KPIs: Age of Information, Coverage Probability (99 %) and Service Reliability (99 %, < 5 s).
 * Communication technology selection justifies 4G LTE as the current standard (99 % highway coverage), with 5G SA (Stand Alone) as the future-proof evolution.
 * Validation follows the FESTA framework with Naturalistic Field Trials and statistical KPI analysis.
 
